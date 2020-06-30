@@ -1,4 +1,4 @@
-**[[Home]]** | **[[User Guide]]** | **[[Quick Start]]** | **[[Troubleshooting]]** | **[[Performance]]** | **[[Old Panels Info ]] | [[https://bitbucket.org/mreiser/panels-hardware/wiki/Home|Panels Hardware]]
+**[[Home]]** | **[[User Guide]]** | **[[Quick Start]]** | **[[Troubleshooting]]** | **[[Performance]]** | **[[Old Panels Info ]] | [[https://github.org/iorodeo/mreiser_panels_hardware_backup/wiki/Home|Panels Hardware]]
 
 <<toc>>
 
